@@ -15,5 +15,9 @@ Make sure to require Internet permissions in your `AndroidManifest.xml` file:
 In the Application class install `Appcommons` :
 
 ```java
-
+@Override
+protected void attachBaseContext(Context base) {
+    super.attachBaseContext(base);
+    AppCommons.install(this);
+}
 ```
