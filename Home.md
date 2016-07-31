@@ -21,3 +21,7 @@ protected void attachBaseContext(Context base) {
     AppCommons.install(this);
 }
 ```
+
+### Features
+
+1. [EditText utils]()
