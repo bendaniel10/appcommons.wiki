@@ -13,7 +13,7 @@ if (EditTextUtils.isInValid(
 }
 ```
 ### Handling Validation Error
-Whenever an the validation fails, Appcommons will show the error using `android.support.design.widget.setError(...)` if you are using the TextInputLayout. If not, it will use `EditText.setError(...)`
+Whenever a validation rule fails, Appcommons will show the error using `android.support.design.widget.setError(...)` if you are using the TextInputLayout. If not, it will use `EditText.setError(...)`
 
 ### Error message customization
 You can customize the error message by setting it in the `AppCommonsConfiguration`. For example:
