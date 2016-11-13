@@ -4,6 +4,15 @@ Appcommons is a collection of frequently used tools in Android Development.
 
 ### Setup
 
+Add this dependencies to your app level build.gradle file.
+
+```groovy
+compile 'com.google.guava:guava:18.0'
+compile 'com.android.support:appcompat-v7:25.0.0'
+compile 'com.android.support:design:25.0.0'
+compile 'com.google.code.gson:gson:2.4'
+```
+
 In your Android Application class install `Appcommons` :
 
 ```java
