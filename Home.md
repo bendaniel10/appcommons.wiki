@@ -26,4 +26,4 @@ protected void attachBaseContext(Context base) {
 ### Features
 
 1. [EditText utils](https://github.com/bendaniel10/appcommons/wiki/EditText-Utilities)
-
+2. [Enhanced Shared Preferences](https://github.com/bendaniel10/appcommons/wiki/Enhanced-Shared-Preferences)
