@@ -7,10 +7,12 @@ Appcommons is a collection of frequently used tools in Android Development.
 Add this dependencies to your app level build.gradle file.
 
 ```groovy
-compile 'com.google.guava:guava:18.0'
-compile 'com.android.support:appcompat-v7:25.0.0'
-compile 'com.android.support:design:25.0.0'
-compile 'com.google.code.gson:gson:2.4'
+    def supportVer = '27.1.0'
+
+    implementation 'com.google.guava:guava:22.0'
+    implementation "com.android.support:appcompat-v7:$supportVer"
+    implementation "com.android.support:design:$supportVer"
+    implementation 'com.google.code.gson:gson:2.8.1'
 ```
 
 In your Android Application class install `Appcommons` :
